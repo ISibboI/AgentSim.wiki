@@ -10,6 +10,7 @@ Roadmap
 * Let Goblins move randomly
 * Let Goblins spread
 * Let Goblins mine
+* Add advanced job handling
 
 0.1.0
 -----
