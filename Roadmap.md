@@ -7,6 +7,8 @@ Roadmap
 
 0.2.0
 -----
+### Done
+* Add age to prevent slowdown
 * Let Goblins move randomly
 * Let Goblins spread
 * Let Goblins mine
