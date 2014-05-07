@@ -1,25 +1,40 @@
 Roadmap
 =======
 
-1.0.0
------
+1.0.0 Full release
+------------------
 * Load Block data from a file
 
-0.2.0
+0.4.0
 -----
-### Done
-* Add age to prevent slowdown
-* Let Goblins move randomly
-* Let Goblins spread
-* Let Goblins mine
-* Add advanced job handling
+* Add global task queue
+* Make agents solve global task #4
+* Add UI to add a task to the queue
 
-0.1.0
------
-### Done
-* Generate entities at random locations
+0.3.0 UI improvements
+---------------------
+* Set target update rate
+* Set target frame rate
+* Add restart button
+* Add settings dialog
+* Pausing
+* Selecting something on the map
+* Turn off/on different render layers
+* Game over message #3 
+* #2 
 
-0.0.0
------
-### Done
-* Generate map with Air, Dirt and Stone
+0.2.0 Basic AI
+--------------
+* ~~Add age to prevent slowdown~~
+* ~~Let Goblins move randomly~~
+* ~~Let Goblins spread~~
+* ~~Let Goblins mine~~
+* ~~Add advanced job handling~~
+
+0.1.0 Entity generation
+-----------------------
+* ~~Generate entities at random locations~~
+
+0.0.0 Map generation
+--------------------
+* ~~Generate map with Air, Dirt and Stone~~
