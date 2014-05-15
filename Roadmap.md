@@ -9,6 +9,7 @@ Roadmap
 -----
 * Add global task queue
 * Make agents solve global task #4
+* Add task queue UI
 * Add UI to add a task to the queue
 
 0.3.0 UI improvements
