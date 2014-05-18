@@ -17,13 +17,13 @@ Roadmap
 * Set target update rate
 * Set target frame rate
 * Add restart button
-* Add settings dialog
 * Pausing
 * Selecting something on the map
 * Turn off/on different render layers
 * Game over message #3 
 * #2 
-* Show update rate
+* ~~Add settings dialog~~
+* ~~Show update rate~~
 
 0.2.0 Basic AI
 --------------
