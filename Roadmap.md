@@ -17,9 +17,9 @@ Roadmap
 * Add restart button
 * Pausing
 * Selecting something on the map
-* Turn off/on different render layers
 * Game over message #3 
 * #2 
+* ~~Turn off/on different render layers~~
 * ~~Set target update rate~~
 * ~~Set target frame rate~~
 * ~~Add settings dialog~~
