@@ -14,14 +14,14 @@ Roadmap
 
 0.3.0 UI improvements
 ---------------------
-* Set target update rate
-* Set target frame rate
 * Add restart button
 * Pausing
 * Selecting something on the map
 * Turn off/on different render layers
 * Game over message #3 
 * #2 
+* ~~Set target update rate~~
+* ~~Set target frame rate~~
 * ~~Add settings dialog~~
 * ~~Show update rate~~
 
