@@ -14,11 +14,11 @@ Roadmap
 
 0.3.0 UI improvements
 ---------------------
-* Add restart button
-* Pausing
 * Selecting something on the map
 * Game over message #3 
 * #2 
+* ~~Add restart button~~
+* ~~Pausing~~
 * ~~Turn off/on different render layers~~
 * ~~Set target update rate~~
 * ~~Set target frame rate~~
