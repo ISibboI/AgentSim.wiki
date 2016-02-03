@@ -14,8 +14,10 @@ Roadmap
 
 0.3.0 UI improvements
 ---------------------
-* Selecting something on the map
-* Game over message #3 
+* Improve AI until it's good enough
+* Show some of the information a goblin has as map overlay
+* ~~Selecting something on the map~~
+* ~~Game over message #3~~
 * #2 
 * ~~Add restart button~~
 * ~~Pausing~~
